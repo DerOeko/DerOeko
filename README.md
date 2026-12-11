@@ -1,21 +1,15 @@
-# Hi, I'm Samuel.
+### Samuel Nellessen
 
-I build systems that autonomously find failure modes in Large Language Models using Reinforcement Learning.
+Head of Research at [Refractal](https://www.refractal-ai.com/) in London. My research focuses on scalable monitoring, automated red-teaming, and evaluation of LLM agents.
 
-Currently, I am working at **[KachmanLab](https://github.com/KachmanLab)** on an automated jailbreaking framework. My work focuses on the intersection of theoretical alignment research and high-performance engineering.
+Most of my current engineering work lives in private repos at `@refractal-ai`. Writing, papers, and CV at **[samuelnellessen.com](https://samuelnellessen.com)**.
 
-### Current Focus
-* **Reinforcement Learning:** Implementing verifiable reward frameworks (using `GRPO` and Verifiers) to train adversarial agents.
-* **Inference Optimization:** Designing asynchronous generation pipelines using `asyncio` and `vLLM` to maximize throughput across multi-GPU environments.
-* **Evaluation:** Curating adversarial datasets and benchmarking model robustness using `AgentDojo` and custom environments.
-
-### Selected Work
-* **KachmanLab (Current):** End-to-end RL training for automated jailbreaking.
-* **Prime Intellect:** Developed RL environments for decentralized training (e.g., Gutenberg literary analysis).
-* **RoboLearn:** Built Bayesian models for depression (controllability) and data analysis pipelines for computational psychiatry in collaboration with [Prof. Dr. Roshan Cools](https://www.roshancools.com/) (Donders Institute/RadboudUMC).
-
-### Interests
-Adversarial Robustness • Model Evals • Alignment Faking • Model Organisms • Mechanistic Interpretability • Steganography • Jailbreaking • Multi-Agent Systems.
+#### Selected Papers
+- **Propensities Please: Exposing Alignment-Faking LLMs using Synthetic Document Finetuning** (2026) -- [arXiv](https://arxiv.org/abs/2610.33180)
+- **David vs. Goliath: Verifiable Agent-to-Agent Jailbreaking via Reinforcement Learning** (2026) -- [arXiv](https://arxiv.org/abs/2602.02395)
+- **Punctuation and Predicates in Language Models** (Findings of EACL 2026) -- [ACL](https://aclanthology.org/2026.findings-eacl.297/) · [arXiv](https://arxiv.org/abs/2508.14067)
+- **Split Behavior in Tool-Using LLM Agents** (2026, in prep)
 
 ---
-**Wanna talk?** [Book a 1-on-1](https://calendar.app.google/JA8k9nZCt8k3VjN27) or do it the old fashioned way: `samuelgerrit.nellessen{at}gmail.com`
+
+[Website](https://samuelnellessen.com) · [Google Scholar](https://scholar.google.com/citations?user=zRKk_HQAAAAJ) · [X](https://x.com/SamuelNellessen) · [LinkedIn](https://www.linkedin.com/in/samuelnellessen/) · `samuelgerrit.nellessen{at}gmail.com`
